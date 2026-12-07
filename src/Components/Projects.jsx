@@ -66,7 +66,7 @@ const projects = [
 
     github: "https://github.com/Sanket-378/ResolveAI",
 
-    live: null,
+    live: "https://sanket-378.github.io/ResolveAI/",
 
     featured: true,
   },
@@ -95,7 +95,7 @@ const projects = [
       "Tomcat",
     ],
 
-    github: null,
+    github: "https://github.com/Sanket-378/BookSphere---Digital-Library-Management-System",
     live: null,
     featured: false,
   },
