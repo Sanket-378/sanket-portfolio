@@ -45,7 +45,7 @@ function Resume() {
 
                   <p className="mt-3 max-w-2xl leading-7 text-slate-400">
                     Explore my technical background, projects, education,
-                    skills, and experience in a concise resume.
+                    skills, and career objective in a concise resume.
                   </p>
                 </div>
 
@@ -70,7 +70,7 @@ function Resume() {
                 </p>
 
                 <p className="mt-2 text-sm font-medium text-slate-200">
-                  Java Backend Development
+                  Java, Spring Boot & React
                 </p>
               </div>
 
@@ -80,7 +80,7 @@ function Resume() {
                 </p>
 
                 <p className="mt-2 text-sm font-medium text-slate-200">
-                  Java · Spring Boot · React · MySQL
+                  Java · Spring Boot · React · FastAPI
                 </p>
               </div>
 
@@ -90,7 +90,7 @@ function Resume() {
                 </p>
 
                 <p className="mt-2 text-sm font-medium text-slate-200">
-                  Internships & Opportunities
+                  Full-time & Internship Opportunities
                 </p>
               </div>
 
@@ -101,7 +101,7 @@ function Resume() {
 
               {/* Download */}
               <a
-                href="/Sanket_Khatkale_Resume.pdf"
+                href={`${import.meta.env.BASE_URL}Sanket_Khatkale_Resume.pdf`}
                 download
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-cyan-400 px-6 py-3 text-sm font-semibold text-slate-950 transition-all hover:bg-cyan-300 hover:shadow-lg hover:shadow-cyan-400/10"
               >
@@ -111,7 +111,7 @@ function Resume() {
 
               {/* View */}
               <a
-                href="/Sanket_Khatkale_Resume.pdf"
+                href={`${import.meta.env.BASE_URL}Sanket_Khatkale_Resume.pdf`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-white/5 px-6 py-3 text-sm font-medium text-white transition-all hover:border-cyan-400/30 hover:bg-cyan-400/5"

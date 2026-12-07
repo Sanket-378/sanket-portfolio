@@ -22,23 +22,21 @@ function About() {
           {/* Main introduction */}
           <div>
             <p className="text-lg leading-8 text-slate-300">
-              I am a Computer Science Engineering student with a strong
-              interest in backend development and software engineering.
-              I enjoy designing APIs, working with databases, and building
-              practical applications that solve real-world problems.
+              I am a Software Developer and Computer Science & Engineering
+              (Data Science) undergraduate with a strong interest in building
+              reliable, useful software.
             </p>
 
             <p className="mt-6 leading-8 text-slate-400">
-              My primary focus is Java backend development using Spring Boot,
-              REST APIs, MySQL, and related technologies. I also have
-              experience working with React, Python, machine learning,
-              and cloud platforms such as AWS.
+              My primary stack is Java, Spring Boot, and React. I also work
+              with Python, FastAPI, Generative AI, RAG, and databases while
+              building full-stack and AI-powered applications.
             </p>
 
             <p className="mt-6 leading-8 text-slate-400">
-              Through projects such as CropCare and other full-stack
-              applications, I have worked across frontend, backend,
-              database, API integration, and deployment workflows.
+              I am open to full-time Software Developer roles and internship
+              opportunities where I can contribute across frontend, backend,
+              database, API integration, and AI workflows.
             </p>
           </div>
 
@@ -51,7 +49,7 @@ function About() {
               </p>
 
               <p className="mt-2 text-lg font-semibold text-white">
-                Java Backend Development
+                Java, Spring Boot & React
               </p>
             </div>
 
@@ -71,7 +69,7 @@ function About() {
               </p>
 
               <p className="mt-2 text-lg font-semibold text-white">
-                AWS · React · AI/ML
+                Generative AI · RAG · FastAPI
               </p>
             </div>
 

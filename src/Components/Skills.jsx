@@ -24,6 +24,7 @@ const skillCategories = [
       "REST APIs",
       "JPA / Hibernate",
       "Maven",
+      "FastAPI",
     ],
   },
   {
@@ -45,6 +46,20 @@ const skillCategories = [
       "MySQL Workbench",
       "Database Design",
       "SQL",
+      "SQLite",
+    ],
+  },
+  {
+    title: "AI & Generative AI",
+    icon: Code2,
+    skills: [
+      "Generative AI",
+      "LLMs",
+      "Agentic AI",
+      "RAG",
+      "LangGraph",
+      "Gemini API",
+      "ChromaDB",
     ],
   },
   {
@@ -148,4 +163,4 @@ function Skills() {
   );
 }
 
-export default Skills;    
+export default Skills;

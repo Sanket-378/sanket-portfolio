@@ -13,7 +13,7 @@ const education = [
     institution: "KIT's College of Engineering",
     location: "Kolhapur, Maharashtra, India",
     duration: "2023 – Present",
-    score: "CGPA: 8.5",
+    score: "CGPA: 8.1",
     current: true,
     description:
       "Pursuing a Bachelor's degree with a focus on software development, data science, machine learning, databases, backend engineering, and cloud technologies.",
@@ -35,7 +35,7 @@ const education = [
     institution: "Maharashtra State Board",
     location: "Maharashtra, India",
     duration: "2021",
-    score: "96%",
+    score: "96.40%",
     current: false,
     description:
       "Completed secondary education with strong academic performance and a solid foundation in mathematics and science.",
@@ -216,7 +216,7 @@ function Education() {
             </p>
 
             <p className="mt-2 text-lg font-bold text-white">
-              8.5
+              8.1
             </p>
 
             <p className="mt-1 text-sm text-slate-500">

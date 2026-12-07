@@ -13,7 +13,7 @@ function Hero() {
 
   return (
     <section
-      id="about"
+      id="home"
       className="relative flex min-h-screen items-center overflow-hidden px-6 pt-28 lg:px-8"
     >
       {/* =====================================================
@@ -41,7 +41,7 @@ function Hero() {
           <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/5 px-4 py-2 text-sm font-medium text-emerald-300">
             <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-sm shadow-emerald-400/50" />
 
-            Open to internship opportunities
+            Open to full-time and internship opportunities
           </div>
 
           {/* Main Heading */}
@@ -55,13 +55,14 @@ function Hero() {
 
           {/* Role */}
           <h2 className="mt-6 text-2xl font-semibold text-slate-200 sm:text-3xl">
-            Java Backend Developer
+            Software Developer
           </h2>
 
           {/* Description */}
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-400 sm:text-lg">
-            Computer Science Engineering student focused on backend
-            development, REST APIs, databases, and cloud technologies.
+            Software Developer and Computer Science & Engineering (Data Science)
+            undergraduate focused on Java, Spring Boot, React, and AI-powered
+            applications.
           </p>
 
           {/* =================================================
@@ -158,9 +159,10 @@ function Hero() {
               "
             >
               <img
-  src={`${import.meta.env.BASE_URL}images/Photo.png`}
-  alt="Sanket Khatkale"
-/>
+                src={`${import.meta.env.BASE_URL}images/Photo.png`}
+                alt="Sanket Khatkale"
+                className="h-full w-full object-cover"
+              />
 
               {/* Very subtle image overlay */}
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/10 via-transparent to-transparent" />

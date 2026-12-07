@@ -1,12 +1,12 @@
 export const personalInfo = {
   name: "Sanket Khatkale",
 
-  role: "Java Backend Developer",
+  role: "Software Developer",
 
-  tagline: "Building reliable backend systems with Java and Spring Boot.",
+  tagline: "Building reliable software with Java, Spring Boot, and React.",
 
   description:
-    "Computer Science Engineering student focused on backend development, REST APIs, databases, and cloud technologies.",
+    "Computer Science & Engineering (Data Science) undergraduate with hands-on experience in full-stack development and Generative AI applications.",
 
   location: "India",
 

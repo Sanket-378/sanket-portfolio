@@ -38,6 +38,40 @@ const projects = [
   },
 
   {
+    title: "ResolveAI – Agentic AI-Powered IT Helpdesk Agent",
+    type: "Agentic AI-Powered IT Helpdesk Agent",
+
+    description:
+      "An AI-powered IT helpdesk agent for context-aware troubleshooting, cited answers, issue classification, priority assessment, and human-approved ticket creation and management.",
+
+    features: [
+      "Troubleshooting with source citations",
+      "Issue classification and priority assessment",
+      "Human-approved ticket creation",
+      "Ticket management with status and activity history",
+      "Hybrid RAG with BM25 and semantic search",
+    ],
+
+    technologies: [
+      "Gemini",
+      "LangGraph",
+      "Hybrid RAG",
+      "BM25",
+      "ChromaDB",
+      "FastAPI",
+      "React",
+      "Tailwind CSS",
+      "SQLite",
+    ],
+
+    github: "https://github.com/Sanket-378/ResolveAI",
+
+    live: null,
+
+    featured: true,
+  },
+
+  {
     title: "Library Management System",
     type: "Java Web Application",
 
@@ -61,41 +95,8 @@ const projects = [
       "Tomcat",
     ],
 
-    github: "https://github.com/Sanket-378",
-
+    github: null,
     live: null,
-
-    featured: false,
-  },
-
-  {
-    title: "SUVIDHA Unified Kiosk",
-    type: "Full-Stack Utility Platform",
-
-    description:
-      "A unified digital service platform that brings multiple public utility services together through a single interface with dedicated user and administrative workflows.",
-
-    features: [
-      "Electricity service management",
-      "Gas service management",
-      "Municipal services",
-      "Authentication system",
-      "Admin analytics dashboard",
-    ],
-
-    technologies: [
-      "React",
-      "Node.js",
-      "Express",
-      "MySQL",
-      "Tailwind CSS",
-      "REST APIs",
-    ],
-
-    github: "https://github.com/Sanket-378",
-
-    live: null,
-
     featured: false,
   },
 ];
@@ -186,15 +187,17 @@ function Projects() {
 
                     {/* GitHub */}
 
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:border-cyan-400/30 hover:bg-cyan-400/10"
-                    >
-                      <Code2 size={17} />
-                      GitHub
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:border-cyan-400/30 hover:bg-cyan-400/10"
+                      >
+                        <Code2 size={17} />
+                        GitHub
+                      </a>
+                    )}
 
                     {/* Live Demo */}
 

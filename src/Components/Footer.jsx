@@ -35,9 +35,8 @@ function Footer() {
             </a>
 
             <p className="mt-3 max-w-md text-sm leading-6 text-slate-500">
-              Computer Science & Engineering student focused on Java backend
-              development, Spring Boot, full-stack applications, and cloud
-              technologies.
+              Software Developer focused on Java, Spring Boot, React, and
+              AI-powered applications.
             </p>
           </div>
 

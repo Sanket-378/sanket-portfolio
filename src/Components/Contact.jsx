@@ -1,28 +1,16 @@
 import {
   Mail,
   MapPin,
-  MessageCircle,
   Send,
   ArrowUpRight,
   Code2,
   BriefcaseBusiness,
 } from "lucide-react";
-
-function GitHubIcon({ size = 19 }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      aria-hidden="true"
-    >
-      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.866-.014-1.7-2.782.605-3.369-1.342-3.369-1.342-.455-1.157-1.11-1.465-1.11-1.465-.908-.622.069-.61.069-.61 1.004.071 1.532 1.032 1.532 1.032.892 1.53 2.341 1.088 2.91.832.091-.647.35-1.088.636-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.987 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.58 9.58 0 0 1 2.504.337c1.909-1.296 2.748-1.026 2.748-1.026.546 1.378.202 2.397.1 2.65.64.701 1.028 1.595 1.028 2.688 0 3.847-2.339 4.695-4.566 4.944.359.31.678.921.678 1.857 0 1.34-.012 2.421-.012 2.749 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.523 2 12 2Z" />
-    </svg>
-  );
-}
+import { useState } from "react";
 
 function Contact() {
+  const [formStatus, setFormStatus] = useState("");
+
   const handleSubmit = (e) => {
     e.preventDefault();
 
@@ -33,6 +21,12 @@ function Contact() {
     const message = form.message.value.trim();
 
     if (!name || !email || !message) {
+      setFormStatus("Please complete all fields before sending.");
+      return;
+    }
+
+    if (name.length < 2 || message.length < 10) {
+      setFormStatus("Please enter a valid name and a message of at least 10 characters.");
       return;
     }
 
@@ -48,7 +42,7 @@ function Contact() {
     );
 
     window.location.href =
-      `mailto:sanketkhatkale@gmail.com?subject=${subject}&body=${body}`;
+      `mailto:sanketkhatkale07@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -69,8 +63,8 @@ function Contact() {
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-7 text-slate-400">
-            I'm open to internship opportunities, backend development
-            roles, collaborative projects, and conversations around
+            I'm open to full-time Software Developer roles, internship
+            opportunities, collaborative projects, and conversations around
             software engineering and technology.
           </p>
         </div>
@@ -99,7 +93,7 @@ function Contact() {
 
               {/* Email */}
               <a
-                href="mailto:sanketkhatkale@gmail.com"
+                href="mailto:sanketkhatkale07@gmail.com"
                 className="group flex items-center gap-4 rounded-xl border border-white/10 bg-slate-950/40 p-4 transition-all duration-300 hover:border-cyan-400/30 hover:bg-cyan-400/5"
               >
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-cyan-400">
@@ -112,7 +106,7 @@ function Contact() {
                   </p>
 
                   <p className="mt-1 truncate text-sm font-medium text-slate-200">
-                    sanketkhatkale@gmail.com
+                    sanketkhatkale07@gmail.com
                   </p>
                 </div>
 
@@ -302,6 +296,9 @@ function Contact() {
                 <Send size={17} />
               </button>
 
+              <p role="status" aria-live="polite" className="text-sm text-slate-500">
+                {formStatus || "This form opens your default email app; it does not send messages from the site."}
+              </p>
             </form>
 
           </div>
@@ -314,15 +311,15 @@ function Contact() {
           <p className="text-sm text-slate-500">
             Prefer email? Reach me directly at{" "}
             <a
-              href="mailto:sanketkhatkale@gmail.com"
+                href="mailto:sanketkhatkale07@gmail.com"
               className="font-medium text-slate-300 transition-colors hover:text-cyan-400"
             >
-              sanketkhatkale@gmail.com
+                  sanketkhatkale07@gmail.com
             </a>
           </p>
 
           <a
-            href="mailto:sanketkhatkale@gmail.com"
+            href="mailto:sanketkhatkale07@gmail.com"
             className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-cyan-400 transition-colors hover:text-cyan-300"
           >
             Email me
